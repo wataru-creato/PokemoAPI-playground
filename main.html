@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta charset="utf-8">
+        <title>メインページ</title>
+        <link rel="stylesheet" href="main.css">
+        </head>
+        <body>
+            <h1>ポケモン一覧</h1>
+            <select name="generation" id="generation-select">
+                <option value="">全選択</option>
+                <option value="1">【1世代】カントー地方（赤/緑）</option>
+                <option value="2">【2世代】ジョウト地方（金/銀）</option>
+                <option value="3">【3世代】ホウエン地方（ルビー/サファイア）</option>
+                <option value="4">【4世代】シンオウ地方（ダイヤモンド/パール）</option>
+                <option value="5">【5世代】イッシュ地方（ブラック/ホワイト）</option>
+                <option value="6">【6世代】カロス地方（X/Y）</option>
+                <option value="7">【7世代】アローラ地方（サン/ムーン）</option>
+                <option value="8">【8世代】ガラル地方（ソード/シールド）</option>
+                <option value="9">【9世代】パルデア地方（スカーレット/バイオレット）</option>
+                </select>
+
+                <input type="text" placeholder="検索" id="searchWord"></input>
+            
+            <div id="pokemonList" class="grid"></div>
+             <div id="pokemonInfo" class="hidden">  
+                <button id="close">×</button>
+                <div id="detailInfo"></div>
+                <button type="submit" id="favorites" name="favorites">☆ お気に入り</button>
+                <textarea id="memo" rows="2" cols="30"></textarea>
+            </div>
+            
+            
+           <button id="loadMore">もっとみる</button>
+           <script src="main.js"></script>
+        </body>
+        
+    </html>
