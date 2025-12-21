@@ -176,9 +176,11 @@ async function displayPokemon(list){
         card.dataset.index=idx;
         card.addEventListener("click",()=>detailInfo(sp));
         card.innerHTML=`
+                    <div class="card-inner">
                     <h2>${sp.jaName}</h2>
                     <img src="${sp.image}" alt="${sp.jaName}">
-                    <p>タイプ：${sp.types.join(",")}</p>`;
+                    <p>タイプ：${sp.types.join(",")}</p>
+                    </div>`;
 
         document.getElementById("pokemonList").appendChild(card);
 
@@ -200,14 +202,20 @@ function detailInfo(pokemon){
     currentPokemonId=pokemon.id;
      
     document.getElementById("detailInfo").innerHTML=
-    `<h2>${pokemon.jaName}</h2>
+    `<div class="rounded-2xl shadow-xl p-8">
+    <h2 class="font-bold text-3xl">${pokemon.jaName}</h2>
     <img src="${pokemon.image}"
-    alt="${pokemon.jaName}">
+    alt="${pokemon.jaName}" class="w-full">
     <p>タイプ:${pokemon.types.join(",")}</p>
-    <p>高さ:${pokemon.height}</p>
-    <p>重さ:${pokemon.weight}</p>
-    <p>種族値:<br> ${pokemon.stats.map(s => statJP[s.name] + ":" + s.value).join("<br>")}</p>`
+    <p>高さ:${pokemon.height/10}m</p>
+    <p>重さ:${pokemon.weight/10}kg</p>
+    <p>種族値:<br> ${pokemon.stats.map(s => statJP[s.name] + ":" + s.value).join("<br>")}</p>
+    </div>`
     document.getElementById("pokemonInfo").classList.remove("hidden");
+    document.getElementById("pokemonList").classList.add(
+        "opacity-30",
+        "pointer-events-none"
+    );
     
 
     console.log("表示できていますよ");
@@ -219,6 +227,10 @@ function hidenbutton(){
     document.getElementById("pokemonInfo").classList.add("hidden");
     console.log("clickしました,けす");
     console.log("結果",pokemonInfo);
+    document.getElementById("pokemonList").classList.remove(
+         "opacity-30",
+        "pointer-events-none"
+    );
 }
 
 function favoritesMode(pokemonID){

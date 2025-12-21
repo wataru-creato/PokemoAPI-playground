@@ -3,14 +3,20 @@
     <head>
         <meta charset="utf-8">
         <title>PokemonAPI_ログイン画面</title>
+        <link rel="stylesheet" href="login.css">
+        <script src="https://cdn.tailwindcss.com"></script>
         </head>
-    <body>
-        <h1>ログインページ</h1>
-            <input type="text" name="user" id="user" placeholder="ユーザ名"></input><br>
-            <input type="password" name="pass" id="pass" placeholder="パスワード" value=""></input></br>
+    <body class="font-main">
+        <h1 class="text-xl font-bold">ログインページ</h1>
+        <div class="max-w-md mx-auto mt-10"></div>
+  
+            <input type="text" name="user" id="user" placeholder="ユーザ名" class="appearance-none block  bg-gray-200 text-gray-700 rounded py-3 px-4 mb-3 leading-tight focus:outline-none focus:bg-white"></input><br>
+            <input type="password" name="pass" id="pass" placeholder="パスワード" value="" class="appearance-none block  bg-gray-200 text-gray-700 rounded py-3 px-4 mb-3 leading-tight focus:outline-none focus:bg-white"></input></br>
+    </div>
+</div>
 
-            <button type="submit" name="login" id="loginBtn">ログインする</button>
-            <u><a href="register.html">新規登録はこちら</a></u>
+            <button type="submit" name="login" id="loginBtn" class="h-12 overflow-hidden rounded bg-blue-500 px-5 py-2.5 text-white transition-all duration-300 hover:bg-blue-800 hover:ring-2 hover:ring-neutral-800 hover:ring-offset-2">ログインする</button>
+            <u><a href="register.html" class="h-12 overflow-hidden rounded bg-green-500 px-5 py-2.5 text-white transition-all duration-300 hover:bg-green-800 hover:ring-2 hover:ring-neutral-800 hover:ring-offset-2">新規登録はこちら</a></u>
         </body>
         <script src="login.js"></script>
     </html>

@@ -12,3 +12,12 @@
     inset:0;
     z-index:1000;
 }
+
+.card-inner {
+  background: #fff;
+  border: 1px solid #ddd;
+  border-radius: 12px;
+  padding: 16px;
+  box-shadow: 0 4px 12px rgba(0,0,0,.1);
+  height: 100%;
+}
